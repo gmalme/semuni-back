@@ -14,8 +14,8 @@ CREATE TABLE carro (
   marca VARCHAR(100) NOT NULL,
   modelo VARCHAR(100) NOT NULL,
   ano INT,
-  problema VARCHAR(255),
-  diagnostico VARCHAR(255)
+  problema VARCHAR(1000),
+  diagnostico VARCHAR(4000)
 );
 
 -- Tabela de relacionamento (OneToMany unidirecional Oficina -> Carros)

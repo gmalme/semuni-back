@@ -18,3 +18,6 @@ spring:
 
 server:
   port: 8080
+openai:
+  api:
+    key: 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
