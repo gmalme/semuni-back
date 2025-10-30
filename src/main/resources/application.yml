@@ -20,4 +20,4 @@ server:
   port: 8080
 openai:
   api:
-    key: YOUR-SECRET
+    key:
