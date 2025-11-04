@@ -1,37 +1,21 @@
 package br.com.universidade.oficina.model;
 
-import javax.persistence.*;
-import javax.validation.constraints.NotBlank;
+// TO DO: adicionar as anotações JPA (@Entity, @Table) e configurar índice "idx_carro_oficina_id" em oficina_id
+// TO DO: declarar os campos:
+//   - Long id (@Id, @GeneratedValue(strategy = GenerationType.IDENTITY))
+//   - String marca (@NotBlank)
+//   - String modelo (@NotBlank)
+//   - Integer ano
+//   - String problema
+//   - String diagnostico
+// TO DO: mapear a associação N:1 com Oficina (@ManyToOne(fetch = LAZY, optional = true) + @JoinColumn(name = "oficina_id"))
+// TO DO: gerar getters e setters para todos os campos
 
-@Entity
-@Table(name = "carro")
+// importações ficarão necessárias após implementação
+// import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+// import javax.persistence.*;
+// import javax.validation.constraints.NotBlank;
+
 public class Carro {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
-    @NotBlank(message = "Marca é obrigatória")
-    private String marca;
-
-    @NotBlank(message = "Modelo é obrigatório")
-    private String modelo;
-
-    private Integer ano;
-    private String problema;
-    private String diagnostico;
-
-    public Carro() { }
-
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
-    public String getMarca() { return marca; }
-    public void setMarca(String marca) { this.marca = marca; }
-    public String getModelo() { return modelo; }
-    public void setModelo(String modelo) { this.modelo = modelo; }
-    public Integer getAno() { return ano; }
-    public void setAno(Integer ano) { this.ano = ano; }
-    public String getProblema() { return problema; }
-    public void setProblema(String problema) { this.problema = problema; }
-    public String getDiagnostico() { return diagnostico; }
-    public void setDiagnostico(String diagnostico) { this.diagnostico = diagnostico; }
+    // TO DO: implementar atributos, construtores, getters e setters
 }
