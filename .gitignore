@@ -1,0 +1,12 @@
+target/
+build/
+.env
+.env.*
+*.local.yml
+application-local.yml
+target/
+build/
+.env
+.env.*
+*.local.yml
+application-local.yml
